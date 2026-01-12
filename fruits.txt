@@ -1,0 +1,10 @@
+apple
+grape
+banana
+papaya
+mango
+pineapple
+watermelon
+strawberry
+kiwi
+pear
